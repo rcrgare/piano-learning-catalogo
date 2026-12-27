@@ -1,9 +1,9 @@
 {
   "nome": "Catalogo Piano Learning",
   "versione": 1,
-  "aggiornato": "2026-12-20",
+  "aggiornato": "2026-12-27",
   "nota": "Solo composizioni di pubblico dominio con file MIDI sotto licenza che consente l'uso commerciale (Pubblico dominio, CC BY, CC BY-SA). Mostrare il campo 'crediti' nella schermata Informazioni.",
-  "totale_brani": 714,
+  "totale_brani": 712,
   "brani": [
     {
       "id": "strauss-the-blue-danube-waltz-main-theme",
@@ -3186,21 +3186,6 @@
       "difficolta": 4
     },
     {
-      "id": "schubert-ungarische-melodie",
-      "titolo": "Ungarische Melodie",
-      "compositore": "Franz Schubert",
-      "opera": "D.817",
-      "file": "brani/schubert-ungarische-melodie.mid",
-      "durata_sec": 163,
-      "licenza": "Pubblico dominio",
-      "licenza_url": null,
-      "autore_midi": "Felix Braun",
-      "fonte": "Mutopia Project",
-      "fonte_url": "https://www.mutopiaproject.org/ftp/SchubertF/D817/Ungarische/",
-      "crediti": "MIDI: Felix Braun / Mutopia Project (https://www.mutopiaproject.org/ftp/SchubertF/D817/Ungarische/) — Licenza: Pubblico dominio",
-      "difficolta": 5
-    },
-    {
       "id": "schumann-album-pour-la-jeunesse-1-melodie",
       "titolo": "Album pour la jeunesse - 1.Mélodie",
       "compositore": "Robert Schumann",
@@ -6049,21 +6034,6 @@
       "fonte_url": "https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-15/",
       "crediti": "MIDI: Magnus Lewis-Smith / Mutopia Project (https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-15/) — Licenza: Pubblico dominio",
       "difficolta": 3
-    },
-    {
-      "id": "comeau-ellen-s-song",
-      "titolo": "Ellen's Song",
-      "compositore": "O. Comeau",
-      "opera": null,
-      "file": "brani/comeau-ellen-s-song.mid",
-      "durata_sec": 23,
-      "licenza": "CC BY-SA 2.5",
-      "licenza_url": "https://creativecommons.org/licenses/by-sa/2.5/",
-      "autore_midi": "John Comeau",
-      "fonte": "Mutopia Project",
-      "fonte_url": "https://www.mutopiaproject.org/ftp/ComeauO/ellens_song/",
-      "crediti": "MIDI: John Comeau / Mutopia Project (https://www.mutopiaproject.org/ftp/ComeauO/ellens_song/) — Licenza: CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5/)",
-      "difficolta": 1
     },
     {
       "id": "czerny-50-melodische-ubungsstucke-no-1",
