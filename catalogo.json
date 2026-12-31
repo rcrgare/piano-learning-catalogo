@@ -1,7 +1,7 @@
 {
   "nome": "Catalogo Piano Learning",
   "versione": 1,
-  "aggiornato": "2026-12-30",
+  "aggiornato": "2026-12-31",
   "nota": "Solo composizioni di pubblico dominio con file MIDI sotto licenza che consente l'uso commerciale (Pubblico dominio, CC BY, CC BY-SA). Mostrare il campo 'crediti' nella schermata Informazioni.",
   "totale_brani": 1045,
   "brani": [
@@ -431,14 +431,14 @@
       "compositore": "Johann Sebastian Bach",
       "opera": "BWV Anh. 118",
       "file": "brani/bach-minuet-in-b-flat-major.mid",
-      "durata_sec": 78,
+      "durata_sec": 43,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Steven McDougall",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/BachJS/BWVAnh118/BWV-118/",
       "crediti": "MIDI: Steven McDougall / Mutopia Project (https://www.mutopiaproject.org/ftp/BachJS/BWVAnh118/BWV-118/) — Licenza: Pubblico dominio",
-      "difficolta": 2
+      "difficolta": 3
     },
     {
       "id": "bach-minuet-in-c-minor",
@@ -492,14 +492,14 @@
       "compositore": "Johann Sebastian Bach",
       "opera": "BWV Anh. 117b",
       "file": "brani/bach-polonaise-in-f-major.mid",
-      "durata_sec": 48,
+      "durata_sec": 34,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Steven McDougall",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/BachJS/BWVAnh117b/BWV-117b/",
       "crediti": "MIDI: Steven McDougall / Mutopia Project (https://www.mutopiaproject.org/ftp/BachJS/BWVAnh117b/BWV-117b/) — Licenza: Pubblico dominio",
-      "difficolta": 2
+      "difficolta": 3
     },
     {
       "id": "bach-polonaise-in-g-minor",
@@ -507,7 +507,7 @@
       "compositore": "Johann Sebastian Bach",
       "opera": "BWV Anh. 119",
       "file": "brani/bach-polonaise-in-g-minor.mid",
-      "durata_sec": 48,
+      "durata_sec": 34,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Steven McDougall",
@@ -523,14 +523,14 @@
       "compositore": "Felix Mendelssohn Bartholdy",
       "opera": "Op. 19 No. 5",
       "file": "brani/mendelssohn-inquietude.mid",
-      "durata_sec": 517,
+      "durata_sec": 192,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Neil Puttock",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/Mendelssohn-BartholdyF/O19/5.Inquietude/",
       "crediti": "MIDI: Neil Puttock / Mutopia Project (https://www.mutopiaproject.org/ftp/Mendelssohn-BartholdyF/O19/5.Inquietude/), «Inquiétude» — Licenza: Pubblico dominio",
-      "difficolta": 2
+      "difficolta": 4
     },
     {
       "id": "mendelssohn-lied-ohne-worte-opus-102-no-3",
@@ -625,14 +625,14 @@
       "compositore": "Felix Mendelssohn Bartholdy",
       "opera": "Op. 16 No. 2",
       "file": "brani/mendelssohn-scherzo-in-e-minor.mid",
-      "durata_sec": 432,
+      "durata_sec": 146,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Andrew C. Norman",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/Mendelssohn-BartholdyF/O16/mendelssohn-scherzo-eminor/",
       "crediti": "MIDI: Andrew C. Norman / Mutopia Project (https://www.mutopiaproject.org/ftp/Mendelssohn-BartholdyF/O16/mendelssohn-scherzo-eminor/), «Scherzo in E minor» — Licenza: Pubblico dominio",
-      "difficolta": 3
+      "difficolta": 5
     },
     {
       "id": "beethoven-fur-elise",
@@ -861,14 +861,14 @@
       "compositore": "Georges Bizet",
       "opera": null,
       "file": "brani/bizet-entr-acte.mid",
-      "durata_sec": 180,
+      "durata_sec": 107,
       "licenza": "CC BY-SA 2.5",
       "licenza_url": "https://creativecommons.org/licenses/by-sa/2.5/",
       "autore_midi": "Alex O'S",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/BizetG/actii/",
-      "crediti": "MIDI: Alex O'S / Mutopia Project (https://www.mutopiaproject.org/ftp/BizetG/actii/), «Entr'acte» — Licenza: CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5/)",
-      "difficolta": 3
+      "crediti": "MIDI: Alex O'S / Mutopia Project (https://www.mutopiaproject.org/ftp/BizetG/actii/), «Entr'acte» — Licenza: CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5/) — Velocità regolata da RC Digital (2026), stessa licenza",
+      "difficolta": 4
     },
     {
       "id": "bizet-prelude",
@@ -1280,13 +1280,13 @@
       "compositore": "Frédéric Chopin",
       "opera": "Op. 33 No. 1",
       "file": "brani/chopin-mazurka-op-33-no-1.mid",
-      "durata_sec": 145,
+      "durata_sec": 104,
       "licenza": "CC BY 3.0",
       "licenza_url": "https://creativecommons.org/licenses/by/3.0/",
       "autore_midi": "Ryan Prince",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/ChopinFF/O33/Mazurka-Op33-No1/",
-      "crediti": "MIDI: Ryan Prince / Mutopia Project (https://www.mutopiaproject.org/ftp/ChopinFF/O33/Mazurka-Op33-No1/), «Mazurka: Op.33, No.1» — Licenza: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)",
+      "crediti": "MIDI: Ryan Prince / Mutopia Project (https://www.mutopiaproject.org/ftp/ChopinFF/O33/Mazurka-Op33-No1/), «Mazurka: Op.33, No.1» — Licenza: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) — Velocità regolata da RC Digital (2026), stessa licenza",
       "difficolta": 2
     },
     {
@@ -1814,14 +1814,14 @@
       "compositore": "John Field",
       "opera": "H. 37",
       "file": "brani/field-nocturne.mid",
-      "durata_sec": 258,
+      "durata_sec": 184,
       "licenza": "CC BY-SA 4.0",
       "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "autore_midi": "Alex Schreiber",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/FieldJ/H37/Field_Nocturne_5/",
-      "crediti": "MIDI: Alex Schreiber / Mutopia Project (https://www.mutopiaproject.org/ftp/FieldJ/H37/Field_Nocturne_5/), «Nocturne» — Licenza: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
-      "difficolta": 2
+      "crediti": "MIDI: Alex Schreiber / Mutopia Project (https://www.mutopiaproject.org/ftp/FieldJ/H37/Field_Nocturne_5/), «Nocturne» — Licenza: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) — Velocità regolata da RC Digital (2026), stessa licenza",
+      "difficolta": 3
     },
     {
       "id": "gobbaerts-les-etoiles-d-or-no-1-valse",
@@ -2006,7 +2006,7 @@
       "compositore": "Franz Joseph Haydn",
       "opera": "Hob. XVI:28",
       "file": "brani/haydn-sonate-ii-ii-menuetto.mid",
-      "durata_sec": 144,
+      "durata_sec": 83,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Bas Wassink",
@@ -2101,7 +2101,7 @@
       "compositore": "Scott Joplin",
       "opera": null,
       "file": "brani/joplin-elite-syncopations.mid",
-      "durata_sec": 296,
+      "durata_sec": 233,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Benjamin Bloomfield",
@@ -2116,14 +2116,14 @@
       "compositore": "Scott Joplin",
       "opera": null,
       "file": "brani/joplin-magnetic-rag.mid",
-      "durata_sec": 761,
+      "durata_sec": 300,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Kurt Holtrop",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/JoplinS/magnetic/",
       "crediti": "MIDI: Kurt Holtrop / Mutopia Project (https://www.mutopiaproject.org/ftp/JoplinS/magnetic/) — Licenza: Pubblico dominio",
-      "difficolta": 3
+      "difficolta": 5
     },
     {
       "id": "joplin-maple-leaf-rag",
@@ -2191,14 +2191,14 @@
       "compositore": "Scott Joplin",
       "opera": null,
       "file": "brani/joplin-something-doing.mid",
-      "durata_sec": 174,
+      "durata_sec": 137,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Benjamin Bloomfield",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/JoplinS/SomethingDoing/",
       "crediti": "MIDI: Benjamin Bloomfield / Mutopia Project (https://www.mutopiaproject.org/ftp/JoplinS/SomethingDoing/) — Licenza: Pubblico dominio",
-      "difficolta": 4
+      "difficolta": 5
     },
     {
       "id": "joplin-sugar-cane",
@@ -2237,14 +2237,14 @@
       "compositore": "Scott Joplin",
       "opera": null,
       "file": "brani/joplin-the-easy-winners.mid",
-      "durata_sec": 304,
+      "durata_sec": 240,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Tom Harke",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/JoplinS/winners/",
       "crediti": "MIDI: Tom Harke / Mutopia Project (https://www.mutopiaproject.org/ftp/JoplinS/winners/) — Licenza: Pubblico dominio",
-      "difficolta": 4
+      "difficolta": 5
     },
     {
       "id": "joplin-the-entertainer",
@@ -2267,14 +2267,14 @@
       "compositore": "Scott Joplin",
       "opera": null,
       "file": "brani/joplin-the-strenuous-life.mid",
-      "durata_sec": 184,
+      "durata_sec": 145,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Benjamin Bloomfield",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/JoplinS/TheStrenuousLife/",
       "crediti": "MIDI: Benjamin Bloomfield / Mutopia Project (https://www.mutopiaproject.org/ftp/JoplinS/TheStrenuousLife/) — Licenza: Pubblico dominio",
-      "difficolta": 4
+      "difficolta": 5
     },
     {
       "id": "joplin-wall-street-rag",
@@ -2394,14 +2394,14 @@
       "compositore": "Franz Liszt",
       "opera": "S. 171",
       "file": "brani/liszt-second-ballade.mid",
-      "durata_sec": 1394,
+      "durata_sec": 820,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Vassily Checkin",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/LisztF/ballade/",
       "crediti": "MIDI: Vassily Checkin / Mutopia Project (https://www.mutopiaproject.org/ftp/LisztF/ballade/), «Second Ballade» — Licenza: Pubblico dominio",
-      "difficolta": 3
+      "difficolta": 5
     },
     {
       "id": "mozart-gigue-in-g-major",
@@ -2582,14 +2582,14 @@
         "Marcia turca"
       ],
       "file": "brani/mozart-sonate-opus-kv-331-rondo-alla-turca.mid",
-      "durata_sec": 256,
+      "durata_sec": 127,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Rune Zedeler and Chris Sawer",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/MozartWA/KV331/KV331_3_RondoAllaTurca/",
       "crediti": "MIDI: Rune Zedeler and Chris Sawer / Mutopia Project (https://www.mutopiaproject.org/ftp/MozartWA/KV331/KV331_3_RondoAllaTurca/), «Sonate Opus KV 331 - Rondo Alla Turca» — Licenza: Pubblico dominio",
-      "difficolta": 3
+      "difficolta": 5
     },
     {
       "id": "mozart-sonate-opus-kv-331-tema",
@@ -3231,13 +3231,13 @@
       "compositore": "Robert Schumann",
       "opera": "Op. 68 No. 1",
       "file": "brani/schumann-album-pour-la-jeunesse-1-melodie.mid",
-      "durata_sec": 96,
+      "durata_sec": 69,
       "licenza": "CC BY-SA 2.5",
       "licenza_url": "https://creativecommons.org/licenses/by-sa/2.5/",
       "autore_midi": "Philippe Hézaine",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-01-melodie/",
-      "crediti": "MIDI: Philippe Hézaine / Mutopia Project (https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-01-melodie/), «Album pour la jeunesse - 1.Mélodie» — Licenza: CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5/)",
+      "crediti": "MIDI: Philippe Hézaine / Mutopia Project (https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-01-melodie/), «Album pour la jeunesse - 1.Mélodie» — Licenza: CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5/) — Velocità regolata da RC Digital (2026), stessa licenza",
       "difficolta": 2
     },
     {
@@ -3410,13 +3410,13 @@
       "compositore": "Robert Schumann",
       "opera": "Op. 68 No. 3",
       "file": "brani/schumann-album-pour-la-jeunesse-3-chanson-fredonnee.mid",
-      "durata_sec": 96,
+      "durata_sec": 65,
       "licenza": "CC BY-SA 3.0",
       "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "autore_midi": "Philippe Hézaine",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-03-chanson-fredonnee/",
-      "crediti": "MIDI: Philippe Hézaine / Mutopia Project (https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-03-chanson-fredonnee/), «Album pour la jeunesse - 3.Chanson fredonnée» — Licenza: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)",
+      "crediti": "MIDI: Philippe Hézaine / Mutopia Project (https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-03-chanson-fredonnee/), «Album pour la jeunesse - 3.Chanson fredonnée» — Licenza: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/) — Velocità regolata da RC Digital (2026), stessa licenza",
       "difficolta": 2
     },
     {
@@ -3947,14 +3947,14 @@
       "compositore": "Giuseppe Verdi",
       "opera": null,
       "file": "brani/verdi-la-traviata-n2-brindisi.mid",
-      "durata_sec": 290,
+      "durata_sec": 166,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Alberto Corella",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/VerdiG/Traviata_02/",
       "crediti": "MIDI: Alberto Corella / Mutopia Project (https://www.mutopiaproject.org/ftp/VerdiG/Traviata_02/), «La Traviata - N2 Brindisi» — Licenza: Pubblico dominio",
-      "difficolta": 4
+      "difficolta": 5
     },
     {
       "id": "verdi-la-traviata-preludio",
@@ -3966,7 +3966,7 @@
         "Preludio"
       ],
       "file": "brani/verdi-la-traviata-preludio.mid",
-      "durata_sec": 196,
+      "durata_sec": 176,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Alberto Corella",
@@ -3982,14 +3982,14 @@
       "compositore": "Pyotr Tchaikovsky",
       "opera": "Op. 59",
       "file": "brani/tchaikovsky-doumka.mid",
-      "durata_sec": 576,
+      "durata_sec": 487,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Vassily Checkin",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/TchaikovskyPI/O59/dumka/",
       "crediti": "MIDI: Vassily Checkin / Mutopia Project (https://www.mutopiaproject.org/ftp/TchaikovskyPI/O59/dumka/), «Doumka» — Licenza: Pubblico dominio",
-      "difficolta": 4
+      "difficolta": 5
     },
     {
       "id": "tchaikovsky-march-of-the-wooden-soldiers",
@@ -4222,14 +4222,14 @@
       "compositore": "Johann Sebastian Bach",
       "opera": "BWV Anh. 117a",
       "file": "brani/bach-polonaise-in-f-major-2.mid",
-      "durata_sec": 48,
+      "durata_sec": 34,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Steven McDougall",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/BachJS/BWV117a/BWV-117a/",
       "crediti": "MIDI: Steven McDougall / Mutopia Project (https://www.mutopiaproject.org/ftp/BachJS/BWV117a/BWV-117a/), «Polonaise in F major (BWV Anh. 117a)» — Licenza: Pubblico dominio",
-      "difficolta": 2
+      "difficolta": 3
     },
     {
       "id": "bach-ach-was-soll-ich-sunder-machen",
@@ -4814,14 +4814,14 @@
       "compositore": "Johann Sebastian Bach",
       "opera": "BWV 850 (WTC I, No. 5)",
       "file": "brani/bach-das-wohltemperierte-clavier-i-praeludium-v.mid",
-      "durata_sec": 140,
+      "durata_sec": 70,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Itay Perl",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/BachJS/BWV850/bwv850a/",
       "crediti": "MIDI: Itay Perl / Mutopia Project (https://www.mutopiaproject.org/ftp/BachJS/BWV850/bwv850a/), «Das Wohltemperierte Clavier I, Praeludium V» — Licenza: Pubblico dominio",
-      "difficolta": 2
+      "difficolta": 3
     },
     {
       "id": "bach-das-wohltemperierte-clavier-i-fuga-v",
@@ -5166,14 +5166,14 @@
       "compositore": "Johann Sebastian Bach",
       "opera": "BWV 870 (WTC II, No. 1)",
       "file": "brani/bach-das-wohltemperierte-clavier-ii-fuga-i.mid",
-      "durata_sec": 166,
+      "durata_sec": 113,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Jarle Fagerheim",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/BachJS/BWV870/wtk2fuga1/",
       "crediti": "MIDI: Jarle Fagerheim / Mutopia Project (https://www.mutopiaproject.org/ftp/BachJS/BWV870/wtk2fuga1/), «Das Wohltemperierte Clavier II, Fuga I» — Licenza: Pubblico dominio",
-      "difficolta": 3
+      "difficolta": 4
     },
     {
       "id": "bach-das-wohltemperierte-clavier-ii-praeludium-i",
@@ -5310,7 +5310,7 @@
       "compositore": "Johann Sebastian Bach",
       "opera": "BWV 952",
       "file": "brani/bach-fugue-in-c-major.mid",
-      "durata_sec": 136,
+      "durata_sec": 97,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Jacob Lee",
@@ -5342,14 +5342,14 @@
       "compositore": "Johann Sebastian Bach",
       "opera": "BWV 1006a",
       "file": "brani/bach-bwv-1006a-prelude.mid",
-      "durata_sec": 417,
+      "durata_sec": 232,
       "licenza": "CC BY-SA 3.0",
       "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "autore_midi": "Hajo Dezelski",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1006a/bwv-1006a_1/",
-      "crediti": "MIDI: Hajo Dezelski / Mutopia Project (https://www.mutopiaproject.org/ftp/BachJS/BWV1006a/bwv-1006a_1/), «BWV 1006a - Prélude» — Licenza: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)",
-      "difficolta": 2
+      "crediti": "MIDI: Hajo Dezelski / Mutopia Project (https://www.mutopiaproject.org/ftp/BachJS/BWV1006a/bwv-1006a_1/), «BWV 1006a - Prélude» — Licenza: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/) — Velocità regolata da RC Digital (2026), stessa licenza",
+      "difficolta": 3
     },
     {
       "id": "bach-bwv-1006a-loure",
@@ -5358,14 +5358,14 @@
       "compositore": "Johann Sebastian Bach",
       "opera": "BWV 1006a",
       "file": "brani/bach-bwv-1006a-loure.mid",
-      "durata_sec": 146,
+      "durata_sec": 115,
       "licenza": "CC BY-SA 3.0",
       "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "autore_midi": "Hajo Dezelski",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1006a/bwv-1006a_2/",
-      "crediti": "MIDI: Hajo Dezelski / Mutopia Project (https://www.mutopiaproject.org/ftp/BachJS/BWV1006a/bwv-1006a_2/), «BWV 1006a - Loure» — Licenza: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)",
-      "difficolta": 1
+      "crediti": "MIDI: Hajo Dezelski / Mutopia Project (https://www.mutopiaproject.org/ftp/BachJS/BWV1006a/bwv-1006a_2/), «BWV 1006a - Loure» — Licenza: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/) — Velocità regolata da RC Digital (2026), stessa licenza",
+      "difficolta": 2
     },
     {
       "id": "bach-bwv-1006a-gavotte-en-rondeau",
@@ -5374,14 +5374,14 @@
       "compositore": "Johann Sebastian Bach",
       "opera": "BWV 1006a",
       "file": "brani/bach-bwv-1006a-gavotte-en-rondeau.mid",
-      "durata_sec": 400,
+      "durata_sec": 182,
       "licenza": "CC BY-SA 3.0",
       "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "autore_midi": "Hajo Dezelski",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1006a/bwv-1006a_3/",
-      "crediti": "MIDI: Hajo Dezelski / Mutopia Project (https://www.mutopiaproject.org/ftp/BachJS/BWV1006a/bwv-1006a_3/), «BWV 1006a - Gavotte en Rondeau» — Licenza: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)",
-      "difficolta": 1
+      "crediti": "MIDI: Hajo Dezelski / Mutopia Project (https://www.mutopiaproject.org/ftp/BachJS/BWV1006a/bwv-1006a_3/), «BWV 1006a - Gavotte en Rondeau» — Licenza: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/) — Velocità regolata da RC Digital (2026), stessa licenza",
+      "difficolta": 2
     },
     {
       "id": "bach-bwv-1006a-menuet-i",
@@ -5390,13 +5390,13 @@
       "compositore": "Johann Sebastian Bach",
       "opera": "BWV 1006a",
       "file": "brani/bach-bwv-1006a-menuet-i.mid",
-      "durata_sec": 102,
+      "durata_sec": 55,
       "licenza": "CC BY-SA 3.0",
       "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "autore_midi": "Hajo Dezelski",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1006a/bwv-1006a_4/",
-      "crediti": "MIDI: Hajo Dezelski / Mutopia Project (https://www.mutopiaproject.org/ftp/BachJS/BWV1006a/bwv-1006a_4/), «BWV 1006a - Menuet I» — Licenza: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)",
+      "crediti": "MIDI: Hajo Dezelski / Mutopia Project (https://www.mutopiaproject.org/ftp/BachJS/BWV1006a/bwv-1006a_4/), «BWV 1006a - Menuet I» — Licenza: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/) — Velocità regolata da RC Digital (2026), stessa licenza",
       "difficolta": 2
     },
     {
@@ -5406,13 +5406,13 @@
       "compositore": "Johann Sebastian Bach",
       "opera": "BWV 1006a",
       "file": "brani/bach-bwv-1006a-menuet-ii.mid",
-      "durata_sec": 96,
+      "durata_sec": 51,
       "licenza": "CC BY-SA 3.0",
       "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "autore_midi": "Hajo Dezelski",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1006a/bwv-1006a_5/",
-      "crediti": "MIDI: Hajo Dezelski / Mutopia Project (https://www.mutopiaproject.org/ftp/BachJS/BWV1006a/bwv-1006a_5/), «BWV 1006a - Menuet II» — Licenza: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)",
+      "crediti": "MIDI: Hajo Dezelski / Mutopia Project (https://www.mutopiaproject.org/ftp/BachJS/BWV1006a/bwv-1006a_5/), «BWV 1006a - Menuet II» — Licenza: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/) — Velocità regolata da RC Digital (2026), stessa licenza",
       "difficolta": 2
     },
     {
@@ -5422,13 +5422,13 @@
       "compositore": "Johann Sebastian Bach",
       "opera": "BWV 1006a",
       "file": "brani/bach-bwv-1006a-bourree.mid",
-      "durata_sec": 145,
+      "durata_sec": 60,
       "licenza": "CC BY-SA 3.0",
       "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "autore_midi": "Hajo Dezelski",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1006a/bwv-1006a_6/",
-      "crediti": "MIDI: Hajo Dezelski / Mutopia Project (https://www.mutopiaproject.org/ftp/BachJS/BWV1006a/bwv-1006a_6/), «BWV 1006a - Bourrée» — Licenza: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)",
+      "crediti": "MIDI: Hajo Dezelski / Mutopia Project (https://www.mutopiaproject.org/ftp/BachJS/BWV1006a/bwv-1006a_6/), «BWV 1006a - Bourrée» — Licenza: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/) — Velocità regolata da RC Digital (2026), stessa licenza",
       "difficolta": 2
     },
     {
@@ -5438,14 +5438,14 @@
       "compositore": "Johann Sebastian Bach",
       "opera": "BWV 1006a",
       "file": "brani/bach-bwv-1006a-gigue.mid",
-      "durata_sec": 97,
+      "durata_sec": 51,
       "licenza": "CC BY-SA 3.0",
       "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "autore_midi": "Hajo Dezelski",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1006a/bwv-1006a_7/",
-      "crediti": "MIDI: Hajo Dezelski / Mutopia Project (https://www.mutopiaproject.org/ftp/BachJS/BWV1006a/bwv-1006a_7/), «BWV 1006a - Gigue» — Licenza: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)",
-      "difficolta": 2
+      "crediti": "MIDI: Hajo Dezelski / Mutopia Project (https://www.mutopiaproject.org/ftp/BachJS/BWV1006a/bwv-1006a_7/), «BWV 1006a - Gigue» — Licenza: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/) — Velocità regolata da RC Digital (2026), stessa licenza",
+      "difficolta": 3
     },
     {
       "id": "bach-musicalisches-opfer-ricercare",
@@ -5955,14 +5955,14 @@
       "compositore": "Franz Behr",
       "opera": null,
       "file": "brani/behr-in-may.mid",
-      "durata_sec": 96,
+      "durata_sec": 69,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "John Mamoun",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/BehrF/in_may_piano/",
       "crediti": "MIDI: John Mamoun / Mutopia Project (https://www.mutopiaproject.org/ftp/BehrF/in_may_piano/) — Licenza: Pubblico dominio",
-      "difficolta": 1
+      "difficolta": 2
     },
     {
       "id": "blumenthal-les-deux-anges",
@@ -5971,14 +5971,14 @@
       "compositore": "Jacques Blumenthal",
       "opera": null,
       "file": "brani/blumenthal-les-deux-anges.mid",
-      "durata_sec": 230,
+      "durata_sec": 210,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Stan Sanderson",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/BlumenthalJ/mdeux/",
       "crediti": "MIDI: Stan Sanderson / Mutopia Project (https://www.mutopiaproject.org/ftp/BlumenthalJ/mdeux/), «Les Deux Anges» — Licenza: Pubblico dominio",
-      "difficolta": 2
+      "difficolta": 3
     },
     {
       "id": "burgmuller-la-candeur",
@@ -6003,14 +6003,14 @@
       "compositore": "Johann Friedrich Burgmüller",
       "opera": null,
       "file": "brani/burgmuller-el-perdon-de-ploermel.mid",
-      "durata_sec": 985,
+      "durata_sec": 236,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Alberto Corella",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/BurgmullerJFF/ploermel/",
       "crediti": "MIDI: Alberto Corella / Mutopia Project (https://www.mutopiaproject.org/ftp/BurgmullerJFF/ploermel/), «EL PERDÓN DE PLOËRMEL» — Licenza: Pubblico dominio",
-      "difficolta": 2
+      "difficolta": 5
     },
     {
       "id": "chopin-trois-nouvelles-etudes-no-1-f-minor",
@@ -6035,14 +6035,14 @@
       "compositore": "Frédéric Chopin",
       "opera": "Op. 6 No. 1",
       "file": "brani/chopin-mazurka-op-6-no-1.mid",
-      "durata_sec": 220,
+      "durata_sec": 100,
       "licenza": "CC BY 3.0",
       "licenza_url": "https://creativecommons.org/licenses/by/3.0/",
       "autore_midi": "Ryan Prince",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/ChopinFF/O6/Mazurka-Op6-No1/",
-      "crediti": "MIDI: Ryan Prince / Mutopia Project (https://www.mutopiaproject.org/ftp/ChopinFF/O6/Mazurka-Op6-No1/), «Mazurka: Op.6, No.1» — Licenza: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)",
-      "difficolta": 2
+      "crediti": "MIDI: Ryan Prince / Mutopia Project (https://www.mutopiaproject.org/ftp/ChopinFF/O6/Mazurka-Op6-No1/), «Mazurka: Op.6, No.1» — Licenza: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) — Velocità regolata da RC Digital (2026), stessa licenza",
+      "difficolta": 4
     },
     {
       "id": "chopin-etude-a-moll",
@@ -6473,14 +6473,14 @@
       "compositore": "Carl Czerny",
       "opera": "Op. 821 No. 7",
       "file": "brani/czerny-160-eight-measure-exercises-no-7.mid",
-      "durata_sec": 31,
+      "durata_sec": 15,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Manuel Castejon Limas",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/CzernyC/Op_821/Czerny_Op_821_No_007/",
       "crediti": "MIDI: Manuel Castejon Limas / Mutopia Project (https://www.mutopiaproject.org/ftp/CzernyC/Op_821/Czerny_Op_821_No_007/), «160 Eight-Measure Exercises, No. 7» — Licenza: Pubblico dominio",
-      "difficolta": 2
+      "difficolta": 3
     },
     {
       "id": "czerny-160-eight-measure-exercises-no-8",
@@ -6505,14 +6505,14 @@
       "compositore": "Carl Czerny",
       "opera": "Op. 821 No. 9",
       "file": "brani/czerny-160-eight-measure-exercises-no-9.mid",
-      "durata_sec": 23,
+      "durata_sec": 12,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Manuel Castejon Limas",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/CzernyC/Op_821/Czerny_Op_821_No_009/",
       "crediti": "MIDI: Manuel Castejon Limas / Mutopia Project (https://www.mutopiaproject.org/ftp/CzernyC/Op_821/Czerny_Op_821_No_009/), «160 Eight-Measure Exercises, No. 9» — Licenza: Pubblico dominio",
-      "difficolta": 3
+      "difficolta": 4
     },
     {
       "id": "czerny-160-eight-measure-exercises-no-10",
@@ -6537,14 +6537,14 @@
       "compositore": "Carl Czerny",
       "opera": "Op. 821 No. 11",
       "file": "brani/czerny-160-eight-measure-exercises-no-11.mid",
-      "durata_sec": 31,
+      "durata_sec": 18,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Manuel Castejon Limas",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/CzernyC/Op_821/Czerny_Op_821_No_011/",
       "crediti": "MIDI: Manuel Castejon Limas / Mutopia Project (https://www.mutopiaproject.org/ftp/CzernyC/Op_821/Czerny_Op_821_No_011/), «160 Eight-Measure Exercises, No. 11» — Licenza: Pubblico dominio",
-      "difficolta": 3
+      "difficolta": 5
     },
     {
       "id": "czerny-160-eight-measure-exercises-no-12",
@@ -6553,14 +6553,14 @@
       "compositore": "Carl Czerny",
       "opera": "Op. 821 No. 12",
       "file": "brani/czerny-160-eight-measure-exercises-no-12.mid",
-      "durata_sec": 31,
+      "durata_sec": 18,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Manuel Castejon Limas",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/CzernyC/Op_821/Czerny_Op_821_No_012/",
       "crediti": "MIDI: Manuel Castejon Limas / Mutopia Project (https://www.mutopiaproject.org/ftp/CzernyC/Op_821/Czerny_Op_821_No_012/), «160 Eight-Measure Exercises, No. 12» — Licenza: Pubblico dominio",
-      "difficolta": 2
+      "difficolta": 3
     },
     {
       "id": "czerny-160-eight-measure-exercises-no-13",
@@ -6617,14 +6617,14 @@
       "compositore": "Carl Czerny",
       "opera": "Op. 821 No. 16",
       "file": "brani/czerny-160-eight-measure-exercises-no-16.mid",
-      "durata_sec": 16,
+      "durata_sec": 11,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Manuel Castejon Limas",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/CzernyC/Op_821/Czerny_Op_821_No_016/",
       "crediti": "MIDI: Manuel Castejon Limas / Mutopia Project (https://www.mutopiaproject.org/ftp/CzernyC/Op_821/Czerny_Op_821_No_016/), «160 Eight-Measure Exercises, No. 16» — Licenza: Pubblico dominio",
-      "difficolta": 4
+      "difficolta": 5
     },
     {
       "id": "czerny-160-eight-measure-exercises-no-17",
@@ -6633,14 +6633,14 @@
       "compositore": "Carl Czerny",
       "opera": "Op. 821 No. 17",
       "file": "brani/czerny-160-eight-measure-exercises-no-17.mid",
-      "durata_sec": 31,
+      "durata_sec": 15,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Manuel Castejon Limas",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/CzernyC/Op_821/Czerny_Op_821_No_017/",
       "crediti": "MIDI: Manuel Castejon Limas / Mutopia Project (https://www.mutopiaproject.org/ftp/CzernyC/Op_821/Czerny_Op_821_No_017/), «160 Eight-Measure Exercises, No. 17» — Licenza: Pubblico dominio",
-      "difficolta": 2
+      "difficolta": 3
     },
     {
       "id": "czerny-160-eight-measure-exercises-no-18",
@@ -6983,14 +6983,14 @@
       "compositore": "Georg Friedrich Händel",
       "opera": "Aylesford Pieces No. 15",
       "file": "brani/handel-menuet-ii-trio-2.mid",
-      "durata_sec": 72,
+      "durata_sec": 49,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Bas Wassink",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/HandelGF/Aylesford/15-menuetii/",
       "crediti": "MIDI: Bas Wassink / Mutopia Project (https://www.mutopiaproject.org/ftp/HandelGF/Aylesford/15-menuetii/), «Menuet II (Trio) – Aylesford Pieces n. 15» — Licenza: Pubblico dominio",
-      "difficolta": 2
+      "difficolta": 3
     },
     {
       "id": "handel-air-2",
@@ -7141,14 +7141,14 @@
       "compositore": "Rodolphe Kreutzer",
       "opera": null,
       "file": "brani/kruetzer-ladoiska.mid",
-      "durata_sec": 48,
+      "durata_sec": 29,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Martin Usher",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/Kruetzer/lodiska/",
       "crediti": "MIDI: Martin Usher / Mutopia Project (https://www.mutopiaproject.org/ftp/Kruetzer/lodiska/), «Ladoiska» — Licenza: Pubblico dominio",
-      "difficolta": 3
+      "difficolta": 4
     },
     {
       "id": "kumar-prelude",
@@ -7371,7 +7371,7 @@
       "compositore": "Alfred H. Pease",
       "opera": null,
       "file": "brani/pease-amaryllis.mid",
-      "durata_sec": 170,
+      "durata_sec": 98,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Stan Sanderson",
@@ -7387,14 +7387,14 @@
       "compositore": "Dora Pejačević",
       "opera": "Op. 4",
       "file": "brani/pejacsevich-gondellied.mid",
-      "durata_sec": 249,
+      "durata_sec": 178,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Stjepan Brbot",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/PejacsevichD/O4/Gondellied/",
       "crediti": "MIDI: Stjepan Brbot / Mutopia Project (https://www.mutopiaproject.org/ftp/PejacsevichD/O4/Gondellied/), «Gondellied» — Licenza: Pubblico dominio",
-      "difficolta": 2
+      "difficolta": 3
     },
     {
       "id": "pleyel-rondo",
@@ -7419,14 +7419,14 @@
       "compositore": "Nikolai Rimsky-Korsakov",
       "opera": "Op. 11 No. 1",
       "file": "brani/rimsky-impromptu.mid",
-      "durata_sec": 186,
+      "durata_sec": 93,
       "licenza": "CC BY-SA 3.0",
       "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "autore_midi": "Thomas Amthor",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/Rimsky-KorsakovN/O11/rimsky-korsakov-op11-1/",
-      "crediti": "MIDI: Thomas Amthor / Mutopia Project (https://www.mutopiaproject.org/ftp/Rimsky-KorsakovN/O11/rimsky-korsakov-op11-1/), «Impromptu» — Licenza: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)",
-      "difficolta": 3
+      "crediti": "MIDI: Thomas Amthor / Mutopia Project (https://www.mutopiaproject.org/ftp/Rimsky-KorsakovN/O11/rimsky-korsakov-op11-1/), «Impromptu» — Licenza: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/) — Velocità regolata da RC Digital (2026), stessa licenza",
+      "difficolta": 5
     },
     {
       "id": "rimsky-novellette",
@@ -7435,14 +7435,14 @@
       "compositore": "Nikolai Rimsky-Korsakov",
       "opera": "Op. 11 No. 2",
       "file": "brani/rimsky-novellette.mid",
-      "durata_sec": 217,
+      "durata_sec": 118,
       "licenza": "CC BY-SA 3.0",
       "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "autore_midi": "Thomas Amthor",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/Rimsky-KorsakovN/O11/rimsky-korsakov-op11-2/",
-      "crediti": "MIDI: Thomas Amthor / Mutopia Project (https://www.mutopiaproject.org/ftp/Rimsky-KorsakovN/O11/rimsky-korsakov-op11-2/), «Novellette» — Licenza: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)",
-      "difficolta": 4
+      "crediti": "MIDI: Thomas Amthor / Mutopia Project (https://www.mutopiaproject.org/ftp/Rimsky-KorsakovN/O11/rimsky-korsakov-op11-2/), «Novellette» — Licenza: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/) — Velocità regolata da RC Digital (2026), stessa licenza",
+      "difficolta": 5
     },
     {
       "id": "rimsky-scherzino",
@@ -7451,14 +7451,14 @@
       "compositore": "Nikolai Rimsky-Korsakov",
       "opera": "Op. 11 No. 3",
       "file": "brani/rimsky-scherzino.mid",
-      "durata_sec": 111,
+      "durata_sec": 64,
       "licenza": "CC BY-SA 3.0",
       "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "autore_midi": "Thomas Amthor",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/Rimsky-KorsakovN/O11/rimsky-korsakov-op11-3/",
-      "crediti": "MIDI: Thomas Amthor / Mutopia Project (https://www.mutopiaproject.org/ftp/Rimsky-KorsakovN/O11/rimsky-korsakov-op11-3/), «Scherzino» — Licenza: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)",
-      "difficolta": 4
+      "crediti": "MIDI: Thomas Amthor / Mutopia Project (https://www.mutopiaproject.org/ftp/Rimsky-KorsakovN/O11/rimsky-korsakov-op11-3/), «Scherzino» — Licenza: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/) — Velocità regolata da RC Digital (2026), stessa licenza",
+      "difficolta": 5
     },
     {
       "id": "rimsky-etude",
@@ -7467,14 +7467,14 @@
       "compositore": "Nikolai Rimsky-Korsakov",
       "opera": "Op. 11 No. 4",
       "file": "brani/rimsky-etude.mid",
-      "durata_sec": 171,
+      "durata_sec": 81,
       "licenza": "CC BY-SA 3.0",
       "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "autore_midi": "Thomas Amthor",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/Rimsky-KorsakovN/O11/rimsky-korsakov-op11-4/",
-      "crediti": "MIDI: Thomas Amthor / Mutopia Project (https://www.mutopiaproject.org/ftp/Rimsky-KorsakovN/O11/rimsky-korsakov-op11-4/), «Etude» — Licenza: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)",
-      "difficolta": 3
+      "crediti": "MIDI: Thomas Amthor / Mutopia Project (https://www.mutopiaproject.org/ftp/Rimsky-KorsakovN/O11/rimsky-korsakov-op11-4/), «Etude» — Licenza: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/) — Velocità regolata da RC Digital (2026), stessa licenza",
+      "difficolta": 5
     },
     {
       "id": "rimsky-fugue-sur-le-nom-de-bach",
@@ -7593,14 +7593,14 @@
       "compositore": "P. Spagnoletti",
       "opera": null,
       "file": "brani/spagnoletti-the-countess-of-farnham-s-waltz.mid",
-      "durata_sec": 60,
+      "durata_sec": 41,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Martin Usher",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/Spagnoletti/farnham/",
       "crediti": "MIDI: Martin Usher / Mutopia Project (https://www.mutopiaproject.org/ftp/Spagnoletti/farnham/), «The Countess of Farnham's Waltz» — Licenza: Pubblico dominio",
-      "difficolta": 3
+      "difficolta": 4
     },
     {
       "id": "spagnoletti-la-dorset",
@@ -8571,14 +8571,14 @@
         "Introduzione"
       ],
       "file": "brani/verdi-la-traviata-n1-introduzione.mid",
-      "durata_sec": 721,
+      "durata_sec": 285,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Alberto Corella",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/VerdiG/Traviata_01/",
       "crediti": "MIDI: Alberto Corella / Mutopia Project (https://www.mutopiaproject.org/ftp/VerdiG/Traviata_01/), «La Traviata - N1 Introduzione» — Licenza: Pubblico dominio",
-      "difficolta": 3
+      "difficolta": 5
     },
     {
       "id": "verdi-la-traviata-n3-valzer-e-duetto",
@@ -8590,14 +8590,14 @@
         "Valzer e duetto"
       ],
       "file": "brani/verdi-la-traviata-n3-valzer-e-duetto.mid",
-      "durata_sec": 856,
+      "durata_sec": 325,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Alberto Corella",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/VerdiG/Traviata_03/",
       "crediti": "MIDI: Alberto Corella / Mutopia Project (https://www.mutopiaproject.org/ftp/VerdiG/Traviata_03/), «La Traviata - N3 Valzer e duetto» — Licenza: Pubblico dominio",
-      "difficolta": 3
+      "difficolta": 5
     },
     {
       "id": "verdi-la-traviata-n4-streta-dell-introduzione",
@@ -8609,14 +8609,14 @@
         "Stretta dell'introduzione"
       ],
       "file": "brani/verdi-la-traviata-n4-streta-dell-introduzione.mid",
-      "durata_sec": 288,
+      "durata_sec": 94,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Alberto Corella",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/VerdiG/Traviata_04/",
       "crediti": "MIDI: Alberto Corella / Mutopia Project (https://www.mutopiaproject.org/ftp/VerdiG/Traviata_04/), «La Traviata - N4 Streta dell'introduzione» — Licenza: Pubblico dominio",
-      "difficolta": 4
+      "difficolta": 5
     },
     {
       "id": "verdi-la-traviata-n5-scena-ed-aria",
@@ -8625,14 +8625,14 @@
       "compositore": "Giuseppe Verdi",
       "opera": null,
       "file": "brani/verdi-la-traviata-n5-scena-ed-aria.mid",
-      "durata_sec": 571,
+      "durata_sec": 409,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Alberto Corella",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/VerdiG/Traviata_05/",
       "crediti": "MIDI: Alberto Corella / Mutopia Project (https://www.mutopiaproject.org/ftp/VerdiG/Traviata_05/), «La Traviata - N5 Scena ed aria» — Licenza: Pubblico dominio",
-      "difficolta": 3
+      "difficolta": 4
     },
     {
       "id": "verdi-la-traviata-n6-scena-ed-aria",
@@ -8641,14 +8641,14 @@
       "compositore": "Giuseppe Verdi",
       "opera": null,
       "file": "brani/verdi-la-traviata-n6-scena-ed-aria.mid",
-      "durata_sec": 651,
+      "durata_sec": 399,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Alberto Corella",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/VerdiG/Traviata_06/",
       "crediti": "MIDI: Alberto Corella / Mutopia Project (https://www.mutopiaproject.org/ftp/VerdiG/Traviata_06/), «La Traviata - N6 Scena ed aria» — Licenza: Pubblico dominio",
-      "difficolta": 4
+      "difficolta": 5
     },
     {
       "id": "verdi-la-traviata-n7-scena-e-duetto",
@@ -8660,14 +8660,14 @@
         "Duetto"
       ],
       "file": "brani/verdi-la-traviata-n7-scena-e-duetto.mid",
-      "durata_sec": 1130,
+      "durata_sec": 794,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Alberto Corella",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/VerdiG/Traviata_07/",
       "crediti": "MIDI: Alberto Corella / Mutopia Project (https://www.mutopiaproject.org/ftp/VerdiG/Traviata_07/), «La Traviata - N7 Scena e duetto» — Licenza: Pubblico dominio",
-      "difficolta": 3
+      "difficolta": 4
     },
     {
       "id": "verdi-la-traviata-n8-scena-e-duettino",
@@ -8679,14 +8679,14 @@
         "Scena e duettino"
       ],
       "file": "brani/verdi-la-traviata-n8-scena-e-duettino.mid",
-      "durata_sec": 362,
+      "durata_sec": 204,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Alberto Corella",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/VerdiG/Traviata_08/",
       "crediti": "MIDI: Alberto Corella / Mutopia Project (https://www.mutopiaproject.org/ftp/VerdiG/Traviata_08/), «La Traviata - N8 Scena e duettino» — Licenza: Pubblico dominio",
-      "difficolta": 3
+      "difficolta": 4
     },
     {
       "id": "verdi-la-traviata-n9-scena-ed-aria",
@@ -8695,14 +8695,14 @@
       "compositore": "Giuseppe Verdi",
       "opera": null,
       "file": "brani/verdi-la-traviata-n9-scena-ed-aria.mid",
-      "durata_sec": 686,
+      "durata_sec": 460,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Alberto Corella",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/VerdiG/Traviata_09/",
       "crediti": "MIDI: Alberto Corella / Mutopia Project (https://www.mutopiaproject.org/ftp/VerdiG/Traviata_09/), «La Traviata - N9 Scena ed aria» — Licenza: Pubblico dominio",
-      "difficolta": 3
+      "difficolta": 4
     },
     {
       "id": "verdi-la-traviata-n10-finale-del-atto-ii",
@@ -8711,14 +8711,14 @@
       "compositore": "Giuseppe Verdi",
       "opera": null,
       "file": "brani/verdi-la-traviata-n10-finale-del-atto-ii.mid",
-      "durata_sec": 165,
+      "durata_sec": 83,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Alberto Corella",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/VerdiG/Traviata_10/",
       "crediti": "MIDI: Alberto Corella / Mutopia Project (https://www.mutopiaproject.org/ftp/VerdiG/Traviata_10/), «La Traviata - N10 Finale del Atto II» — Licenza: Pubblico dominio",
-      "difficolta": 4
+      "difficolta": 5
     },
     {
       "id": "verdi-la-traviata-n11-coro-di-zingari",
@@ -8730,14 +8730,14 @@
         "Coro di zingarelle"
       ],
       "file": "brani/verdi-la-traviata-n11-coro-di-zingari.mid",
-      "durata_sec": 335,
+      "durata_sec": 173,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Alberto Corella",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/VerdiG/Traviata_11/",
       "crediti": "MIDI: Alberto Corella / Mutopia Project (https://www.mutopiaproject.org/ftp/VerdiG/Traviata_11/), «La Traviata - N11 Coro di zingari» — Licenza: Pubblico dominio",
-      "difficolta": 3
+      "difficolta": 5
     },
     {
       "id": "verdi-la-traviata-n12-coro-di-mattadori-spagnuoli",
@@ -8749,14 +8749,14 @@
         "Coro di mattadori spagnuoli"
       ],
       "file": "brani/verdi-la-traviata-n12-coro-di-mattadori-spagnuoli.mid",
-      "durata_sec": 346,
+      "durata_sec": 178,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Alberto Corella",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/VerdiG/Traviata_12/",
       "crediti": "MIDI: Alberto Corella / Mutopia Project (https://www.mutopiaproject.org/ftp/VerdiG/Traviata_12/), «La Traviata - N12 Coro di mattadori spagnuoli» — Licenza: Pubblico dominio",
-      "difficolta": 4
+      "difficolta": 5
     },
     {
       "id": "verdi-la-traviata-n13-seguito-del-finale-ii",
@@ -8768,14 +8768,14 @@
         "Seguito del Finale II"
       ],
       "file": "brani/verdi-la-traviata-n13-seguito-del-finale-ii.mid",
-      "durata_sec": 1122,
+      "durata_sec": 483,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Alberto Corella",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/VerdiG/Traviata_13/",
       "crediti": "MIDI: Alberto Corella / Mutopia Project (https://www.mutopiaproject.org/ftp/VerdiG/Traviata_13/), «La Traviata - N13 Seguito del Finale II» — Licenza: Pubblico dominio",
-      "difficolta": 3
+      "difficolta": 5
     },
     {
       "id": "verdi-la-traviata-n14-largo-del-finale-ii",
@@ -8787,7 +8787,7 @@
         "Largo del Finale II"
       ],
       "file": "brani/verdi-la-traviata-n14-largo-del-finale-ii.mid",
-      "durata_sec": 243,
+      "durata_sec": 270,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Alberto Corella",
@@ -8803,7 +8803,7 @@
       "compositore": "Giuseppe Verdi",
       "opera": null,
       "file": "brani/verdi-la-traviata-n15-scena-ed-aria.mid",
-      "durata_sec": 542,
+      "durata_sec": 558,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Alberto Corella",
@@ -8822,14 +8822,14 @@
         "Coro baccanale"
       ],
       "file": "brani/verdi-la-traviata-n16-coro-baccanale.mid",
-      "durata_sec": 163,
+      "durata_sec": 82,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Alberto Corella",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/VerdiG/Traviata_16/",
       "crediti": "MIDI: Alberto Corella / Mutopia Project (https://www.mutopiaproject.org/ftp/VerdiG/Traviata_16/), «La Traviata - N16 Coro baccanale» — Licenza: Pubblico dominio",
-      "difficolta": 3
+      "difficolta": 4
     },
     {
       "id": "verdi-la-traviata-n17-scena-e-duetto",
@@ -8841,14 +8841,14 @@
         "Duetto"
       ],
       "file": "brani/verdi-la-traviata-n17-scena-e-duetto.mid",
-      "durata_sec": 998,
+      "durata_sec": 605,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Alberto Corella",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/VerdiG/Traviata_17/",
       "crediti": "MIDI: Alberto Corella / Mutopia Project (https://www.mutopiaproject.org/ftp/VerdiG/Traviata_17/), «La Traviata - N17 Scena e duetto» — Licenza: Pubblico dominio",
-      "difficolta": 3
+      "difficolta": 4
     },
     {
       "id": "verdi-la-traviata-n18-scena-finale",
@@ -8857,14 +8857,14 @@
       "compositore": "Giuseppe Verdi",
       "opera": null,
       "file": "brani/verdi-la-traviata-n18-scena-finale.mid",
-      "durata_sec": 476,
+      "durata_sec": 279,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Alberto Corella",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/VerdiG/Traviata_18/",
       "crediti": "MIDI: Alberto Corella / Mutopia Project (https://www.mutopiaproject.org/ftp/VerdiG/Traviata_18/), «La Traviata - N18 Scena finale» — Licenza: Pubblico dominio",
-      "difficolta": 3
+      "difficolta": 4
     },
     {
       "id": "wanhal-rondo",
@@ -8927,14 +8927,14 @@
         "Chiaro di luna"
       ],
       "file": "brani/beethoven-sonata-no-14-al-chiaro-di-luna-2-movimento-allegretto.mid",
-      "durata_sec": 179,
+      "durata_sec": 71,
       "licenza": "CC BY-SA 2.5",
       "licenza_url": "https://creativecommons.org/licenses/by-sa/2.5/",
       "autore_midi": "Stewart Holmes",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/BeethovenLv/O27/moonlight/",
-      "crediti": "MIDI: Stewart Holmes / Mutopia Project (https://www.mutopiaproject.org/ftp/BeethovenLv/O27/moonlight/), «Sonata No. 14 «Al chiaro di luna» – 2° movimento: Allegretto» — Licenza: CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5/)",
-      "difficolta": 2
+      "crediti": "MIDI: Stewart Holmes / Mutopia Project (https://www.mutopiaproject.org/ftp/BeethovenLv/O27/moonlight/), «Sonata No. 14 «Al chiaro di luna» – 2° movimento: Allegretto» — Licenza: CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5/) — Velocità regolata da RC Digital (2026), stessa licenza",
+      "difficolta": 3
     },
     {
       "id": "beethoven-sonata-no-14-al-chiaro-di-luna-3-movimento-presto-agitato",
@@ -9010,14 +9010,14 @@
       "compositore": "Johann Sebastian Bach",
       "opera": "BWV 816",
       "file": "brani/bach-suite-francese-n-5-gavotte.mid",
-      "durata_sec": 96,
+      "durata_sec": 44,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Joel Mayes",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/BachJS/BWV816/french-suite-5/",
       "crediti": "MIDI: Joel Mayes / Mutopia Project (https://www.mutopiaproject.org/ftp/BachJS/BWV816/french-suite-5/), «Suite francese n. 5 – Gavotte» — Licenza: Pubblico dominio",
-      "difficolta": 2
+      "difficolta": 4
     },
     {
       "id": "bach-suite-francese-n-5-bourree",
@@ -9026,14 +9026,14 @@
       "compositore": "Johann Sebastian Bach",
       "opera": "BWV 816",
       "file": "brani/bach-suite-francese-n-5-bourree.mid",
-      "durata_sec": 120,
+      "durata_sec": 47,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Joel Mayes",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/BachJS/BWV816/french-suite-5/",
       "crediti": "MIDI: Joel Mayes / Mutopia Project (https://www.mutopiaproject.org/ftp/BachJS/BWV816/french-suite-5/), «Suite francese n. 5 – Bourrée» — Licenza: Pubblico dominio",
-      "difficolta": 2
+      "difficolta": 4
     },
     {
       "id": "bach-suite-francese-n-5-loure",
@@ -9042,7 +9042,7 @@
       "compositore": "Johann Sebastian Bach",
       "opera": "BWV 816",
       "file": "brani/bach-suite-francese-n-5-loure.mid",
-      "durata_sec": 96,
+      "durata_sec": 76,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Joel Mayes",
@@ -9058,14 +9058,14 @@
       "compositore": "Johann Sebastian Bach",
       "opera": "BWV 816",
       "file": "brani/bach-suite-francese-n-5-gigue.mid",
-      "durata_sec": 168,
+      "durata_sec": 97,
       "licenza": "Pubblico dominio",
       "licenza_url": null,
       "autore_midi": "Joel Mayes",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/BachJS/BWV816/french-suite-5/",
       "crediti": "MIDI: Joel Mayes / Mutopia Project (https://www.mutopiaproject.org/ftp/BachJS/BWV816/french-suite-5/), «Suite francese n. 5 – Gigue» — Licenza: Pubblico dominio",
-      "difficolta": 3
+      "difficolta": 4
     },
     {
       "id": "bach-suite-francese-n-6-allemande",
@@ -12990,13 +12990,13 @@
       "compositore": "Arcangelo Corelli",
       "opera": "from Clementi, Op. 42",
       "file": "brani/clementi-op42-corelli-adagio-l45.mid",
-      "durata_sec": 156,
+      "durata_sec": 94,
       "licenza": "CC BY-SA 4.0",
       "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "autore_midi": "Javier Ruiz-Alma",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/ClementiM/O42/clementi-op42/",
-      "crediti": "MIDI: Javier Ruiz-Alma / Mutopia Project (https://www.mutopiaproject.org/ftp/ClementiM/O42/clementi-op42/), «Adagio» — Licenza: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Spartito e MIDI adattati da Piano Learning, distribuiti con la stessa licenza",
+      "crediti": "MIDI: Javier Ruiz-Alma / Mutopia Project (https://www.mutopiaproject.org/ftp/ClementiM/O42/clementi-op42/), «Adagio» — Licenza: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Spartito e MIDI adattati da Piano Learning, distribuiti con la stessa licenza — Velocità regolata da RC Digital (2026), stessa licenza",
       "difficolta": 1
     },
     {
@@ -13214,13 +13214,13 @@
       "compositore": "Stephen Storace",
       "opera": "from Clementi, Op. 42",
       "file": "brani/clementi-op42-fal-lal-la.mid",
-      "durata_sec": 64,
+      "durata_sec": 48,
       "licenza": "CC BY-SA 4.0",
       "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "autore_midi": "Javier Ruiz-Alma",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/ClementiM/O42/clementi-op42/",
-      "crediti": "MIDI: Javier Ruiz-Alma / Mutopia Project (https://www.mutopiaproject.org/ftp/ClementiM/O42/clementi-op42/), «Fal, lal, la» — Licenza: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Spartito e MIDI adattati da Piano Learning, distribuiti con la stessa licenza",
+      "crediti": "MIDI: Javier Ruiz-Alma / Mutopia Project (https://www.mutopiaproject.org/ftp/ClementiM/O42/clementi-op42/), «Fal, lal, la» — Licenza: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Spartito e MIDI adattati da Piano Learning, distribuiti con la stessa licenza — Velocità regolata da RC Digital (2026), stessa licenza",
       "difficolta": 3
     },
     {
@@ -13278,13 +13278,13 @@
       "compositore": "Georg Friedrich Händel",
       "opera": "from Clementi, Op. 42",
       "file": "brani/clementi-op42-handel-judas-maccabaeus-air.mid",
-      "durata_sec": 96,
+      "durata_sec": 65,
       "licenza": "CC BY-SA 4.0",
       "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "autore_midi": "Javier Ruiz-Alma",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/ClementiM/O42/clementi-op42/",
-      "crediti": "MIDI: Javier Ruiz-Alma / Mutopia Project (https://www.mutopiaproject.org/ftp/ClementiM/O42/clementi-op42/), «Air in Judas Maccabeus» — Licenza: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Spartito e MIDI adattati da Piano Learning, distribuiti con la stessa licenza",
+      "crediti": "MIDI: Javier Ruiz-Alma / Mutopia Project (https://www.mutopiaproject.org/ftp/ClementiM/O42/clementi-op42/), «Air in Judas Maccabeus» — Licenza: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Spartito e MIDI adattati da Piano Learning, distribuiti con la stessa licenza — Velocità regolata da RC Digital (2026), stessa licenza",
       "difficolta": 2
     },
     {
@@ -13470,13 +13470,13 @@
       "compositore": "Pietro Domenico Paradies",
       "opera": "from Clementi, Op. 42",
       "file": "brani/clementi-op42-paradies-andante-allegretto.mid",
-      "durata_sec": 240,
+      "durata_sec": 180,
       "licenza": "CC BY-SA 4.0",
       "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "autore_midi": "Javier Ruiz-Alma",
       "fonte": "Mutopia Project",
       "fonte_url": "https://www.mutopiaproject.org/ftp/ClementiM/O42/clementi-op42/",
-      "crediti": "MIDI: Javier Ruiz-Alma / Mutopia Project (https://www.mutopiaproject.org/ftp/ClementiM/O42/clementi-op42/), «Andante Allegretto» — Licenza: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Spartito e MIDI adattati da Piano Learning, distribuiti con la stessa licenza",
+      "crediti": "MIDI: Javier Ruiz-Alma / Mutopia Project (https://www.mutopiaproject.org/ftp/ClementiM/O42/clementi-op42/), «Andante Allegretto» — Licenza: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Spartito e MIDI adattati da Piano Learning, distribuiti con la stessa licenza — Velocità regolata da RC Digital (2026), stessa licenza",
       "difficolta": 2
     },
     {
